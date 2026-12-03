@@ -1,8 +1,8 @@
-package bcu.cmp5332.librarysystem.commands;
-
-import bcu.cmp5332.librarysystem.model.Library;
+package bcu.de07.librarysystem.commands;
 
 import java.time.LocalDate;
+
+import bcu.de07.librarysystem.model.Library;
 
 public class Help implements Command {
 

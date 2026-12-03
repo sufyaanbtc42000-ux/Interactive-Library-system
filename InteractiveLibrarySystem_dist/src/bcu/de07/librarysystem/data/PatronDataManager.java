@@ -1,13 +1,14 @@
-package bcu.cmp5332.librarysystem.data;
+package bcu.de07.librarysystem.data;
 
-import bcu.cmp5332.librarysystem.main.LibraryException;
-import bcu.cmp5332.librarysystem.model.Library;
 import java.io.IOException;
 
-public class LoanDataManager implements DataManager {
-    
-    public final String RESOURCE = "./resources/data/loans.txt";
+import bcu.de07.librarysystem.main.LibraryException;
+import bcu.de07.librarysystem.model.Library;
 
+public class PatronDataManager implements DataManager {
+
+    private final String RESOURCE = "./resources/data/patrons.txt";
+    
     @Override
     public void loadData(Library library) throws IOException, LibraryException {
         // TODO: implementation here
@@ -17,6 +18,5 @@ public class LoanDataManager implements DataManager {
     public void storeData(Library library) throws IOException {
         // TODO: implementation here
     }
-    
 }
  

@@ -1,9 +1,10 @@
-package bcu.cmp5332.librarysystem.commands;
+package bcu.de07.librarysystem.commands;
 
-import bcu.cmp5332.librarysystem.gui.MainWindow;
-import bcu.cmp5332.librarysystem.model.Library;
-import bcu.cmp5332.librarysystem.main.LibraryException;
 import java.time.LocalDate;
+
+import bcu.de07.librarysystem.gui.MainWindow;
+import bcu.de07.librarysystem.main.LibraryException;
+import bcu.de07.librarysystem.model.Library;
 
 public class LoadGUI implements Command {
 

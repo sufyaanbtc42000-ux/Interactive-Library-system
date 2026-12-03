@@ -1,7 +1,8 @@
-package bcu.cmp5332.librarysystem.model;
+package bcu.de07.librarysystem.model;
 
-import bcu.cmp5332.librarysystem.main.LibraryException;
 import java.util.*;
+
+import bcu.de07.librarysystem.main.LibraryException;
 
 public class Library {
     
