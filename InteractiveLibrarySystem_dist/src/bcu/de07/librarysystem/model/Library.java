@@ -19,6 +19,17 @@ public class Library {
         return Collections.unmodifiableList(out);
     }
 
+    /* 
+     * Implemented by: Maryam
+     * Reviewed by: Anisa
+     * Checklist: 4.4 (List all Patrons stored in the system)
+     * Description: Returns a list of all patrons in the system.
+     */
+    public List<Patron> getPatrons() {
+        List<Patron> out = new ArrayList<>(patrons.values());
+        return Collections.unmodifiableList(out);
+    }
+
     public Book getBookByID(int id) throws LibraryException {
         if (!books.containsKey(id)) {
             throw new LibraryException("There is no such book with that ID.");
@@ -26,9 +37,17 @@ public class Library {
         return books.get(id);
     }
 
+    /* 
+     * Implemented by: Sufyaan
+     * Reviewed by: Anisa
+     * Checklist: 4.1 (Add new Patrons) / 4.3 (Show patron details)
+     * Description: Retrieves a specific patron from the system using their ID.
+     */
     public Patron getPatronByID(int id) throws LibraryException {
-        // TODO: implementation here
-        return null;
+        if (!patrons.containsKey(id)) {
+            throw new LibraryException("There is no such patron with that ID.");
+        }
+        return patrons.get(id);
     }
 
     public void addBook(Book book) {
@@ -38,8 +57,16 @@ public class Library {
         books.put(book.getId(), book);
     }
 
+    /* 
+     * Implemented by: Sufyaan
+     * Reviewed by: Anisa
+     * Checklist: 4.1 (Add new Patrons to the system)
+     * Description: Adds a new patron to the system's database and ensures IDs are unique.
+     */
     public void addPatron(Patron patron) {
-        // TODO: implementation here
+        if (patrons.containsKey(patron.getId())) {
+            throw new IllegalArgumentException("Duplicate patron ID.");
+        }
+        patrons.put(patron.getId(), patron);
     }
 }
- 

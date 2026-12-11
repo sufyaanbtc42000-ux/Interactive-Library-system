@@ -31,8 +31,18 @@ public class Main {
                 System.out.println(ex.getMessage());
             }
         }
-        LibraryData.store(library);
+        
+        // Implemented by: Sufyaan
+        // Checklist: 4.8 (Save the status of the system to the backend storage)
+        // Description: Wrapped in a try-catch to ensure we see if saving fails.
+        try {
+            LibraryData.store(library);
+            System.out.println("Data saved successfully!");
+        } catch (Exception e) {
+            System.out.println("FAILED TO SAVE DATA!");
+            e.printStackTrace();
+        }
+        
         System.exit(0);
     }
 }
- 
